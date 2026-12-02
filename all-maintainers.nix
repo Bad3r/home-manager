@@ -341,6 +341,13 @@
     name = "Nick Hu";
     source = "nixpkgs";
   };
+  NicoWeio = {
+    email = "kontakt@nicolaiweitkemper.de";
+    github = "NicoWeio";
+    githubId = 12870528;
+    name = "Nicolai Weitkemper";
+    source = "home-manager";
+  };
   NitroSniper = {
     email = "nitro@ortin.dev";
     github = "NitroSniper";
@@ -1794,6 +1801,13 @@
     githubId = 13599169;
     name = "Marijan Petričević";
     source = "nixpkgs";
+  };
+  master-hax = {
+    email = "vivek@master-hax.com";
+    github = "master-hax";
+    githubId = 17506434;
+    name = "Vivek Revankar";
+    source = "home-manager";
   };
   mateusauler = {
     email = "mateus@auler.dev";
